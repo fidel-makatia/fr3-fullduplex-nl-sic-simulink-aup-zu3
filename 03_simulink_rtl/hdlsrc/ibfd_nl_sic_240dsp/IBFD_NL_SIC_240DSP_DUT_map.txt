@@ -1,0 +1,3 @@
+ibfd_nl_sic_240dsp/IBFD_NL_SIC_240DSP_DUT/GMP56_Basis_Gen_14DSP --> GMP56_Basis_Gen_14DSP
+ibfd_nl_sic_240dsp/IBFD_NL_SIC_240DSP_DUT/Volterra56_Cancel_224DSP --> Volterra56_Cancel_224DSP
+ibfd_nl_sic_240dsp/IBFD_NL_SIC_240DSP_DUT --> IBFD_NL_SIC_240DSP_DUT

@@ -1,0 +1,24 @@
+{
+  "solver": "Ansys HFSS 2025 R2 (v252, Full-Wave 3D DrivenModal 8-Port 4TX+4RX Via-Fenced IBFD FEM)",
+  "center_freq_ghz": 8.4,
+  "wideband_span_ghz": [
+    7.8,
+    9.0
+  ],
+  "carrier_bandwidth_mhz": 400.0,
+  "substrate": "Rogers RO4350B (30 mil = 0.762 mm, er=3.66, tan_d=0.0037, 35 um copper)",
+  "tx_ports": 4,
+  "rx_ports": 4,
+  "total_rf_ports": 8,
+  "element_pitch_mm": 19.6,
+  "tx_rx_row_separation_mm": 27.0,
+  "s22_tx_return_loss_8p4ghz_db": -9.17,
+  "s66_rx_return_loss_8p4ghz_db": -9.11,
+  "s62_direct_tx_to_rx_isolation_8p4ghz_db": -31.17,
+  "s72_diag_tx_to_rx_isolation_8p4ghz_db": -27.35,
+  "s32_tx_mutual_coupling_8p4ghz_db": -19.71,
+  "broadside_array_passive_si_isolation_db": -30.24,
+  "passivity_max_sigma_across_7p8_to_9p0ghz": 0.95799,
+  "reciprocity_frobenius_err_8p4ghz": 0.0,
+  "elapsed_sec": 315.8
+}
